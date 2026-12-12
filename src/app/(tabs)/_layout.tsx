@@ -7,6 +7,9 @@ export default function OngletsLayout() {
         tabBarActiveTintColor: '#003796',
         headerStyle: { backgroundColor: '#003796' },
         headerTintColor: '#ffffff',
+        // Le TP ne demande pas d'icones : on affiche seulement les libelles.
+        tabBarIcon: () => null,
+        tabBarLabelStyle: { fontSize: 13 },
       }}
     >
       <Tabs.Screen name="index" options={{ title: 'Accueil' }} />
