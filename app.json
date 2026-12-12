@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "CampusServices",
+    "slug": "tp5-campus-services",
+    "version": "1.0.0",
+    "scheme": "campusservices",
+    "platforms": ["ios", "android", "web"],
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false }
+  }
+}
